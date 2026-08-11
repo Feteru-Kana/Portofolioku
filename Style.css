@@ -1,0 +1,294 @@
+/* 1. CSS VARIABLES - MUDAH DIUBAH NANTI */
+:root {
+--warna-utama: #2c3e50;
+--warna-aksen: #3498db;
+--warna-latar: #868686;
+--warna-teks: #333;
+--warna-putih: #ffffff;
+}
+/* 2. RESET & GLOBAL STYLE */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.6;
+color: var(--warna-teks);
+background-color: var(--warna-latar);
+}
+.container {
+max-width: 1100px;
+margin: 0 auto;
+padding: 0 20px;
+}
+/* HEADER & NAVBAR DENGAN FLEXBOX */
+header {
+background-color: var(--warna-utama);
+color: var(--warna-putih);
+padding: 15px 0;
+position: sticky; /* Navbar tetap di atas saat scroll */
+top: 0;
+z-index: 100;
+box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+
+}
+header .container {
+display: flex;
+justify-content: space-between; /* Logo kiri, menu kanan */
+align-items: center;
+}
+header .logo {
+font-size: 1.5rem;
+font-weight: bold;
+}
+header nav {
+display: flex;
+gap: 25px; /* Jarak antar link */
+}
+header nav a {
+color: var(--warna-putih);
+text-decoration: none;
+font-weight: 500;
+transition: color 0.3s;
+}
+header nav a:hover {
+color: var(--warna-aksen);
+}
+/* HERO SECTION - FOTO & TEKS BERDAMPINGAN */
+.hero {
+background-color: var(--warna-putih);
+padding: 60px 20px;
+margin-top: 30px;
+border-radius: 15px;
+box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.hero .container {
+display: flex;
+align-items: center;
+gap: 40px;
+}
+.hero .foto-profil {
+width: 200px;
+height: 200px;
+border-radius: 50%;
+object-fit: cover;
+border: 5px solid var(--warna-aksen);
+flex-shrink: 0; /* Foto tidak mengecil */
+}
+.hero-text {
+flex: 1; /* Teks mengambil sisa ruang */
+}
+.hero h2 {
+color: var(--warna-utama);
+font-size: 2.5rem;
+margin-bottom: 15px;
+}
+
+.hero p {
+font-size: 1.2rem;
+color: #666;
+}
+/* 4. STYLING ABOUT SECTION */
+.about {
+background-color: white;
+padding: 40px 20px;
+margin-top: 30px;
+border-radius: 10px;
+box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.about h2 {
+text-align: center;
+color: #db6934;
+margin-bottom: 20px;
+}
+.about p {
+
+text-align: justify; /* Teks rata kanan-kiri */
+max-width: 800px;
+margin: 0 auto; /* Menengahkan paragraf */
+}
+/* 5. STYLING HOBBY */
+.hobby {
+    background-color: white;
+    padding: 40px 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.hobby h3 {
+    text-align: center;
+    color: #db6934;
+    margin-bottom: 20px;
+}
+.hobby p {
+    text-align: justify; /* Teks rata kanan-kiri */
+    max-width: 800px;
+    margin: 0 auto; /* Menengahkan paragraf */
+}
+/* 6. STYLING QUOTE */
+.quote {
+    background-color: white;
+    padding: 40px 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.quote h3 {
+    text-align: center;
+    color: #db6934;
+    margin-bottom: 20px;
+}
+.quote p {
+    text-align: justify; /* Teks rata kanan-kiri */
+    max-width: 800px;
+    margin: 0 auto; /* Menengahkan paragraf */
+}
+/* 7. STYLING EDUCATION */
+.education {
+    background: white;
+    padding: 40px 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.education h5 {
+    text-align: center;
+    color: #db6934;
+    margin-bottom: 20px;
+}
+.education p {
+    text-align: justify;
+    max-width: 800px;
+    margin: 0 auto;
+}
+/* SKILLS SECTION DENGAN GRID */
+.skills {
+background-color: var(--warna-putih);
+padding: 60px 20px;
+margin-top: 30px;
+border-radius: 15px;
+}
+.skills h2 {
+text-align: center;
+color: var(--warna-aksen);
+font-size: 2rem;
+margin-bottom: 10px;
+}
+.skills-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 25px;
+}
+
+.skills-card {
+background-color: var(--warna-putih);
+padding: 10px;
+border-radius: 5px;
+border-left: 4px solid var(--warna-aksen);
+transition: transform 0.3s, box-shadow 0.3s;
+}
+.skills-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+.skills-card h3 {
+color: var(--warna-putih);
+margin-bottom: 10px;
+}
+/* PROJECTS SECTION DENGAN GRID */
+.projects {
+background-color: var(--warna-putih);
+padding: 60px 20px;
+margin-top: 30px;
+border-radius: 15px;
+}
+.projects h2 {
+text-align: center;
+color: var(--warna-utama);
+font-size: 2rem;
+margin-bottom: 40px;
+}
+.projects-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 25px;
+}
+
+.project-card {
+background-color: var(--warna-putih);
+padding: 25px;
+border-radius: 10px;
+border-left: 4px solid var(--warna-aksen);
+transition: transform 0.3s, box-shadow 0.3s;
+}
+.project-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+.project-card h3 {
+color: var(--warna-utama);
+margin-bottom: 10px;
+}
+.project-card p {
+color: #666;
+margin-bottom: 15px;
+}
+.tag {
+display: inline-block;
+background-color: var(--warna-aksen);
+color: white;
+padding: 5px 12px;
+border-radius: 15px;
+font-size: 0.85rem;
+margin-right: 8px;
+}
+/* 8. STYLING FOOTER */
+footer {
+background-color: #db6934;
+color: white;
+text-align: center;
+padding: 20px;
+margin-top: 40px;
+}
+/* RESPONSIVE DESIGN - MOBILE FIRST */
+/* Untuk layar tablet dan lebih kecil */
+@media (max-width: 768px) {
+/* Navbar jadi vertikal */
+header .container {
+flex-direction: column;
+gap: 15px;
+}
+header nav {
+flex-direction: column;
+gap: 10px;
+text-align: center;
+}
+/* Hero section jadi vertikal */
+.hero .container {
+flex-direction: column;
+text-align: center;
+}
+.hero h2 {
+font-size: 2rem;
+}
+
+.hero p {
+font-size: 1rem;
+}
+/* Projects grid jadi 1 kolom */
+.projects-grid {
+grid-template-columns: 1fr;
+}
+}
+/* Untuk layar sangat kecil (HP kecil) */
+@media (max-width: 480px) {
+.hero h2 {
+font-size: 1.5rem;
+}
+.foto-profil {
+width: 150px;
+height: 150px;
+}
+}
